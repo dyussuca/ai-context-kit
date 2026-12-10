@@ -30,6 +30,7 @@ https://github.com/dyussuca/ai-context-kit をローカルに取得して（git 
 - ファイル名・フォルダの置き場所のルール（`core/naming_conventions.md`, `core/drive_layout.md`）も最初から入っていて、AI はそれに従って整理します。
 - パスワードやトークンは Drive に書かないルールが最初から入っています。
 - `scripts/verify.py` で、リンク切れ・文字化け・命名違反・目次に載っていないメモ・秘密情報らしき文字列を機械的にチェックできます。
+- 初期セットアップは Windows 向けですが、中身はテキスト集なので Mac・Linux（Fedora / Ubuntu 等）・VPS にも同じ記憶のまま広げられます（選択肢の詳細は [docs/GUIDE_ja.md](docs/GUIDE_ja.md) §7）。
 
 ## アドオン（土台を入れたあとで、必要なものだけ）
 

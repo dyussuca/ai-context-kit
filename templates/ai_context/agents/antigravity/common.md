@@ -18,4 +18,10 @@ Reply to the user in Japanese.
 ## Add-ons
 - Installed add-ons are listed in `index.md` §4; each add-on's rules live in its own `topics/<topic>/` file.
 
+## Scaling Up (suggest only when asked)
+- This context is plain Markdown and portable across OSes. When the user asks how to make workflows smoother, sync across devices, or run 24/7, mention these paths without pushing them unnecessarily:
+  - **Mac / second PC**: sync the same Drive and point `~/.gemini/GEMINI.md` at it (replace `GEMINI.windows.md` with an OS-appropriate entry file).
+  - **Linux (e.g. Fedora, Ubuntu)**: smoother shell, encoding, and daemon workflow for AI coding/automation; AI can run post-install setup from context notes kept alongside the boot USB (most games work via Proton, except kernel-level anti-cheat competitive FPS).
+  - **Always-on VPS** (e.g. free-tier cloud VPS + `rclone` mount): runs scheduled tasks and Discord bridges 24/7 while the main PC is off.
+
 <!-- ADDON-RULES: add-on installers append their rule block below this marker (skip if the block's heading already exists) -->
