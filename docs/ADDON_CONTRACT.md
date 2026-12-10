@@ -4,7 +4,7 @@ An add-on extends an existing `<GDRIVE>\ai_context\` created by `ai-context-kit`
 
 ## Rules
 1. **Prerequisite**: `<GDRIVE>\ai_context\index.md` must exist and contain `<!-- ADDONS:`. If not, stop and tell the user to install `ai-context-kit` first.
-2. **Own one topic folder**: put the add-on's rules in `ai_context\topics\<topic>\` (Markdown with `entity:` / `updated_at:` frontmatter so `verify.py` passes).
+2. **Own one topic folder**: put the add-on's rules in `ai_context\topics\<topic>\` (Markdown with `entity:` / `updated_at:` frontmatter; ASCII file and folder names per `core\naming_conventions.md`, so `verify.py` passes). Write text as UTF-8 without BOM.
 3. **Register with one line** under the `<!-- ADDONS: ... -->` marker in `index.md`:
    `- **<Add-on name>** (`<repo>` vX.Y): [<Title>](topics/<topic>/<file>.md) — one-line purpose`
    Skip if a line with the same `(`<repo>`` already exists (idempotent).

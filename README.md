@@ -9,10 +9,14 @@ Windows + **Antigravity (`agy`)** 向けです。
 ## 使い方（これだけ）
 
 Windows PC で **Antigravity** を開き、下の文章をそのままコピペして送信してください。
-環境チェック → Drive に `ai_context` 作成 → Antigravity への接続 → 動作確認 → かんたんな質問（呼び方・用途・口調）まで、AI が順番にやってくれます。
+環境チェック → Drive に `ai_context` 作成 → Antigravity への接続 → 動作確認 → かんたんな質問（呼び方・用途・口調・どこまで覚えるか）まで、AI が順番にやってくれます。
+
+**必要なもの**: Windows 10/11、Antigravity、Google ドライブ パソコン版（ログイン済み）、Python 3.11 以上（無ければ AI が案内します）。git は無くても大丈夫です。
+
+入れたあとの育て方（Drive の整理・命名規則・どこまで覚えさせるか）は **[docs/GUIDE_ja.md](docs/GUIDE_ja.md)** にまとめています。
 
 ```text
-https://github.com/dyussuca/ai-context-kit をローカルに clone して、
+https://github.com/dyussuca/ai-context-kit をローカルに取得して（git が無ければ ZIP で）、
 中の AGENT_SETUP.md の手順どおりに、私の Windows PC に環境を構築してください。
 インストールが必要なものがあれば、そのときだけ声をかけてください。
 ```
@@ -22,9 +26,10 @@ https://github.com/dyussuca/ai-context-kit をローカルに clone して、
 ## 仕組み（Modular v2）
 
 - 起動時に読むのは `index.md`・`core/`・`memories/active_summary.md` などの小さなファイルだけ。詳細は `topics/<分野>/` に置いて、必要なときだけ読みます（トークン節約）。
-- Drive は容量が大きいので、調べた結果やうまくいった手順は遠慮なく `topics/` に保存させてOK。
+- 何をどこまで覚えるかは「メモリーレベル」（light / standard / full）で選べます。
+- ファイル名・フォルダの置き場所のルール（`core/naming_conventions.md`, `core/drive_layout.md`）も最初から入っていて、AI はそれに従って整理します。
 - パスワードやトークンは Drive に書かないルールが最初から入っています。
-- `scripts/verify.py` で、リンク切れや書式崩れを機械的にチェックできます。
+- `scripts/verify.py` で、リンク切れ・文字化け・命名違反・目次に載っていないメモ・秘密情報らしき文字列を機械的にチェックできます。
 
 ## アドオン（土台を入れたあとで、必要なものだけ）
 
@@ -40,5 +45,6 @@ https://github.com/dyussuca/ai-context-kit をローカルに clone して、
 - `AGENT_SETUP.md`: AI エージェント向けのセットアップ手順（英語・低トークン）
 - `scripts/check_env.ps1`: 環境チェック
 - `templates/ai_context/`: Drive に置く雛形と `verify.py`
+- `docs/GUIDE_ja.md`: 入れたあとの運用ガイド（人間向け）
 - `docs/ADDON_CONTRACT.md`: アドオンの作り方・入れ方のルール
 - `extras/optional_outlook_emails.ps1`: Classic Outlook のメールを AI に読ませるおまけ

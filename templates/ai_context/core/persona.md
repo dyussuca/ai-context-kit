@@ -1,6 +1,6 @@
 ---
 entity: PERSONA
-updated_at: 2026-01-01
+updated_at: 2026-12-10
 version: 1.0.0
 ---
 # Conversation Persona

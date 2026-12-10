@@ -1,15 +1,15 @@
 ---
 entity: TOPIC_SCHOOL
-updated_at: 2026-01-01
+updated_at: 2026-12-10
 version: 1.0.0
 ---
-# School & Study Topic (`#学校関係`)
+# School & Study Topic
 
-Store course lists, exam dates, assignment deadlines, and study notes here (or split into sub-files under `topics/school/` and link from `index.md`).
+Store course lists, exam dates and deadlines here (split into sub-files under `topics/school/` when it grows). The notes themselves live in the notes folder (`core/drive_layout.md`), named by `core/naming_conventions.md` §4; this topic keeps only facts and pointers.
 
 ## Recommended Sub-Files (Create as Needed)
 - `courses.md`: Timetable, room numbers, instructors, grading criteria
-- `deadlines.md`: Upcoming reports, quizzes, exam dates
+- `deadlines.md`: Upcoming reports, quizzes, exam dates (open items also go to `memories/pending_tasks.md`)
 
 ## Optional Windows Extension: Classic Outlook Mail Reader
 If your university email is configured in **Classic Outlook** on your Windows PC, your AI agent can read recent emails directly via COM without IMAP/OAuth setup:
